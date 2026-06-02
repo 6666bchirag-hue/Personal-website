@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Personal Website</title>
+
+  <style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+  background:white;
+  color:black;
+  overflow-x:hidden;
+}
+
+header{
+  text-align:center;
+  padding:40px 20px;
+  background:#ffd6e7;
+  animation:fadeDown 1.2s;
+}
+
+header h1{
+  color:#ff4f8b;
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+header p{
+  color:black;
+  font-size:18px;
+}
+
+section{
+  width:90%;
+  max-width:700px;
+  margin:25px auto;
+  padding:25px;
+  border-radius:18px;
+  background:white;
+  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+  animation:fadeUp 1s;
+  transition:0.3s;
+}
+
+section:hover{
+  transform:translateY(-5px);
+}
+
+h2{
+  color:#ff69a6;
+  margin-bottom:15px;
+  font-size:28px;
+}
+
+ul{
+  padding-left:20px;
+}
+
+li{
+  margin-bottom:10px;
+}
+
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.skills span{
+  background:#ffd6e7;
+  color:black;
+  padding:10px 15px;
+  border-radius:30px;
+  transition:0.3s;
+}
+
+.skills span:hover{
+  background:#ff69a6;
+  color:white;
+  transform:scale(1.08);
+}
+
+@keyframes fadeDown{
+  from{
+    opacity:0;
+    transform:translateY(-40px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(40px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>B Chirag</h1>
+  <p>Engineering Student</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>
+    Hello! I am interested in Technology,
+    Electronics, VLSI and AI.
+  </p>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <ul>
+    <li>10th - 96.48%</li>
+    <li>2nd PUC - 91.33%</li>
+    <li>Currently studying Engineering</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <ul>
+    <li>Communication</li>
+    <li>Problem Solving</li>
+    <li>Basic Programming</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Hobbies & Interests</h2>
+
+  <div class="skills">
+    <span>♟ Chess - 1300 Rating</span>
+    <span>🧩 Speed Cubing</span>
+    <span>🎌 Anime</span>
+    <span>💻 Technology</span>
+    <span>🤖 AI</span>
+    <span>🏆 Quiz Competitions</span>
+  </div>
+</section>
+
+<section>
+  <h2>Social Activities</h2>
+  <p>
+    Participated in quiz competitions,
+    technical events and AI workshops.
+  </p>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>Email: 6666bchirag@gmail.com</p>
+</section>
+
+</body>
+</html>
